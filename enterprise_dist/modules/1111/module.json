@@ -1,0 +1,7 @@
+{
+  "module": "1111",
+  "source_dir": "1111",
+  "unique_files": 13,
+  "sha256": "cdb02525b8c47db7e88fe98d5d65b7e8318db1d9e4a81ab46e0cffcaaf1281f1",
+  "standalone_runner": "./enterprise_dist/modules/1111/run_module.sh"
+}

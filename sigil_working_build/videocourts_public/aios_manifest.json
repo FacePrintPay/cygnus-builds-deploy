@@ -1,0 +1,17 @@
+{
+  "module": "public",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/videocourts/public",
+  "rel_path": "videocourts/public",
+  "audited_code_files": 1,
+  "had_entrypoint": false,
+  "capabilities": [
+    "media-pipeline:video"
+  ],
+  "routes": [],
+  "media_signals": [
+    "video"
+  ],
+  "files": [
+    "index.html"
+  ]
+}

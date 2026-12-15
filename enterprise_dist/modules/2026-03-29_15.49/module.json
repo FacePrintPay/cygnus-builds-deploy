@@ -1,0 +1,7 @@
+{
+  "module": "2026-03-29_15.49",
+  "source_dir": "2026-03-29_15.49",
+  "unique_files": 13,
+  "sha256": "fd4430abaf20071984b5ecf9545c74d5fdb7e3e29add72ba5339296053f5e411",
+  "standalone_runner": "./enterprise_dist/modules/2026-03-29_15.49/run_module.sh"
+}

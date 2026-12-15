@@ -1,0 +1,33 @@
+{
+  "module": "education",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/videocourts/education",
+  "rel_path": "videocourts/education",
+  "audited_code_files": 5,
+  "had_entrypoint": false,
+  "capabilities": [
+    "media-pipeline:reel",
+    "symbol:reduceMotion",
+    "symbol:NAV",
+    "symbol:FOOT",
+    "symbol:target",
+    "symbol:params",
+    "symbol:statusEl",
+    "symbol:linkEl",
+    "symbol:target",
+    "symbol:params",
+    "symbol:statusEl",
+    "symbol:linkEl",
+    "symbol:target"
+  ],
+  "routes": [],
+  "media_signals": [
+    "reel"
+  ],
+  "files": [
+    "index.html",
+    "avatar-create/index.html",
+    "developers/index.html",
+    "labs/index.html",
+    "signup/index.html"
+  ]
+}

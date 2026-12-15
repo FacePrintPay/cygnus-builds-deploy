@@ -1,0 +1,15 @@
+{
+  "module": "scripts",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/VeRseD_Ai/scripts",
+  "rel_path": "VeRseD_Ai/scripts",
+  "audited_code_files": 1,
+  "had_entrypoint": false,
+  "capabilities": [
+    "general-module-runner"
+  ],
+  "routes": [],
+  "media_signals": [],
+  "files": [
+    "sigil_bootstrap.sh"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "module": "agents",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/AiKre8tive/agents",
+  "rel_path": "AiKre8tive/agents",
+  "audited_code_files": 1,
+  "had_entrypoint": true,
+  "capabilities": [
+    "classdef:ReconAgent"
+  ],
+  "routes": [],
+  "media_signals": [],
+  "files": [
+    "Recon.py"
+  ]
+}

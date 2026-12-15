@@ -1,0 +1,7 @@
+{
+  "module": "2026-03-20_19.48",
+  "source_dir": "2026-03-20_19.48",
+  "unique_files": 13,
+  "sha256": "19a824e58e0f0576f142e1bf62854d1a35a721c425e3da83ef642f879fdafa9a",
+  "standalone_runner": "./enterprise_dist/modules/2026-03-20_19.48/run_module.sh"
+}

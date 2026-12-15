@@ -1,0 +1,19 @@
+{
+  "module": "mars",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/videocourts/mars",
+  "rel_path": "videocourts/mars",
+  "audited_code_files": 2,
+  "had_entrypoint": false,
+  "capabilities": [
+    "symbol:target",
+    "symbol:params",
+    "symbol:statusEl",
+    "symbol:linkEl"
+  ],
+  "routes": [],
+  "media_signals": [],
+  "files": [
+    "index.html",
+    "mars.html"
+  ]
+}

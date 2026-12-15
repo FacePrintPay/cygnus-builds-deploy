@@ -1,0 +1,43 @@
+{
+  "module": "routes",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/PaThosAi/virtual-platform/backend/routes",
+  "rel_path": "PaThosAi/virtual-platform/backend/routes",
+  "audited_code_files": 2,
+  "had_entrypoint": false,
+  "capabilities": [
+    "/api/auth",
+    "/api/auth/login",
+    "/api/auth/register",
+    "/api/pathos",
+    "/api/pathos/execute",
+    "/api/pathos/modules",
+    "media-pipeline:video",
+    "symbol:express",
+    "symbol:router",
+    "symbol:bcrypt",
+    "symbol:jwt",
+    "symbol:users",
+    "symbol:salt",
+    "symbol:hashedPassword",
+    "symbol:user",
+    "symbol:token",
+    "symbol:user",
+    "symbol:express",
+    "symbol:router"
+  ],
+  "routes": [
+    "/api/auth",
+    "/api/auth/login",
+    "/api/auth/register",
+    "/api/pathos",
+    "/api/pathos/execute",
+    "/api/pathos/modules"
+  ],
+  "media_signals": [
+    "video"
+  ],
+  "files": [
+    "auth.js",
+    "pathos.js"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "module": "agents",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/VeRseD_Ai/agents",
+  "rel_path": "VeRseD_Ai/agents",
+  "audited_code_files": 1,
+  "had_entrypoint": true,
+  "capabilities": [
+    "functiondef:sanitize",
+    "functiondef:read_tail",
+    "functiondef:build_payload",
+    "functiondef:write_outputs"
+  ],
+  "routes": [],
+  "media_signals": [],
+  "files": [
+    "export_agentlogs.py"
+  ]
+}

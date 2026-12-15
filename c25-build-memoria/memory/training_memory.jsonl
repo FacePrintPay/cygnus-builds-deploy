@@ -1,0 +1,6 @@
+{"ts":"2026-11-29T14:14:13-05:00","repo":"c25-build-memoria","use_pct":97,"crawldada_lines":67}
+{"ts":"2026-11-29T14:27:44-05:00","pid":24944,"epoch":1,"step":2250,"train_loss":8.8701}
+{"ts":"2026-11-29T14:28:00-05:00","pid":24944,"epoch":1,"step":2250,"train_loss":8.8701}
+{"ts":"2026-11-29T15:12:43-05:00","epoch":1,"step":6500,"train_loss":8.4676,"checkpoints_empty":true}
+{"ts":"2026-11-29T15:13:12-05:00","epoch":1,"step":6500,"train_loss":8.4676,"checkpoints_empty":true}
+{"ts":"2026-11-29T15:26:04-05:00","epoch":1,"step":7500,"train_loss":8.2536,"checkpoints_empty":true}

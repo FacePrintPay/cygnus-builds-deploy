@@ -1,0 +1,44 @@
+{
+  "module": "frontend",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/PaThosAi/virtual-platform/frontend",
+  "rel_path": "PaThosAi/virtual-platform/frontend",
+  "audited_code_files": 10,
+  "had_entrypoint": false,
+  "capabilities": [
+    "/api/auth/login",
+    "/api/auth/register",
+    "/api/pathos/execute",
+    "/api/pathos/modules",
+    "symbol:App",
+    "symbol:Home",
+    "symbol:Login",
+    "symbol:history",
+    "symbol:handleChange",
+    "symbol:handleSubmit",
+    "symbol:response",
+    "symbol:Navbar",
+    "symbol:location",
+    "symbol:isActive",
+    "symbol:Pathos",
+    "symbol:fetchModules"
+  ],
+  "routes": [
+    "/api/auth/login",
+    "/api/auth/register",
+    "/api/pathos/execute",
+    "/api/pathos/modules"
+  ],
+  "media_signals": [],
+  "files": [
+    "index.html",
+    "pitch.html",
+    "src/App.js",
+    "src/index.html",
+    "src/pitch.html",
+    "src/components/Home.js",
+    "src/components/Login.js",
+    "src/components/Navbar.js",
+    "src/components/Pathos.js",
+    "src/components/Register.js"
+  ]
+}

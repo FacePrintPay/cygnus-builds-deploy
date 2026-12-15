@@ -1,0 +1,15 @@
+{
+  "module": "web",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/sovereign-architect/apps/thekre8tive/src/web",
+  "rel_path": "sovereign-architect/apps/thekre8tive/src/web",
+  "audited_code_files": 1,
+  "had_entrypoint": false,
+  "capabilities": [
+    "symbol:send"
+  ],
+  "routes": [],
+  "media_signals": [],
+  "files": [
+    "index.html"
+  ]
+}

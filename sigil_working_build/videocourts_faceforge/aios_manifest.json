@@ -1,0 +1,24 @@
+{
+  "module": "faceforge",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/videocourts/faceforge",
+  "rel_path": "videocourts/faceforge",
+  "audited_code_files": 2,
+  "had_entrypoint": true,
+  "capabilities": [
+    "/api/swap",
+    "media-pipeline:cv2,pillow",
+    "asyncfunctiondef:swap_face",
+    "asyncfunctiondef:get_output"
+  ],
+  "routes": [
+    "/api/swap"
+  ],
+  "media_signals": [
+    "cv2",
+    "pillow"
+  ],
+  "files": [
+    "app.py",
+    "setup-termux.sh"
+  ]
+}

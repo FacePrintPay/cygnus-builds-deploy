@@ -1,0 +1,7 @@
+{
+  "module": "AiKre8tiveGenesis",
+  "source_dir": "AiKre8tiveGenesis",
+  "unique_files": 28,
+  "sha256": "c85c39e798661ce2557e197710be0cb83ee42fb9b6da3862c85da8c78b42f33d",
+  "standalone_runner": "./enterprise_dist/modules/AiKre8tiveGenesis/run_module.sh"
+}

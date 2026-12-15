@@ -1,0 +1,20 @@
+{
+  "module": "contact",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/videocourts/contact",
+  "rel_path": "videocourts/contact",
+  "audited_code_files": 1,
+  "had_entrypoint": false,
+  "capabilities": [
+    "media-pipeline:reel",
+    "symbol:reduceMotion",
+    "symbol:NAV",
+    "symbol:FOOT"
+  ],
+  "routes": [],
+  "media_signals": [
+    "reel"
+  ],
+  "files": [
+    "index.html"
+  ]
+}

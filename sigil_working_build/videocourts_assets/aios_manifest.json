@@ -1,0 +1,38 @@
+{
+  "module": "assets",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/videocourts/assets",
+  "rel_path": "videocourts/assets",
+  "audited_code_files": 8,
+  "had_entrypoint": false,
+  "capabilities": [
+    "media-pipeline:reel,render,video",
+    "symbol:reduceMotion",
+    "symbol:STORE_KEY",
+    "symbol:profile",
+    "symbol:save",
+    "symbol:copy",
+    "symbol:load",
+    "symbol:raw",
+    "symbol:toast",
+    "symbol:TOOLSET_URL",
+    "symbol:EndlessAIToolset",
+    "symbol:res",
+    "symbol:json"
+  ],
+  "routes": [],
+  "media_signals": [
+    "reel",
+    "render",
+    "video"
+  ],
+  "files": [
+    "avatar.js",
+    "c25-endless-ai-toolset.js",
+    "c25-live-system.js",
+    "c25-module-runtime.js",
+    "c25-platform-bus.js",
+    "c25-route-heal.js",
+    "humanoid.js",
+    "site.js"
+  ]
+}

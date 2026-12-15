@@ -1,0 +1,7 @@
+{
+  "module": "22971520-65a0-4178-8759-4d187cbe12b0",
+  "source_dir": "22971520-65a0-4178-8759-4d187cbe12b0",
+  "unique_files": 13,
+  "sha256": "9e2206c06df6a1a93c86cb83b57f18fc457d02b027e83e20d175d127c616be47",
+  "standalone_runner": "./enterprise_dist/modules/22971520-65a0-4178-8759-4d187cbe12b0/run_module.sh"
+}

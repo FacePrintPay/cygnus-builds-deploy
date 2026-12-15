@@ -1,0 +1,23 @@
+### FILE: ./AiMetaverse_Repo/README.md | SHA256: 836676ed8da2a5a441290adb32a0c25d7e4bab450d13b664971e1e5fc25a6d14
+# FacePrintPay Vertical Integrated Monorepo
+All repos integrated as submodules for Constellation 25 system.
+
+
+## Vertical Integration Note
+This repo is part of Constellation 25 - Planetary Agents system. Integrated for sovereign AI-metaverse ops. Agents: [list agents here].
+
+Launched: February 17, 2026.
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=README.md
+
+
+### FILE: ./AiMetaverse_Repo/vercel.json | SHA256: ac150439cf3caa08086d2969810a743e196cc3fc8c74e8c7de43813d7e12ad24
+{
+  "version": 2,
+  "buildCommand": "",
+  "outputDirectory": ".",
+  "cleanUrls": true,
+  "trailingSlash": false
+}
+
+

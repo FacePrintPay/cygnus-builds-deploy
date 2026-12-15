@@ -1,0 +1,37 @@
+{
+  "module": "scripts",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/AiKre8tive/scripts",
+  "rel_path": "AiKre8tive/scripts",
+  "audited_code_files": 9,
+  "had_entrypoint": true,
+  "capabilities": [
+    "media-pipeline:whisper",
+    "symbol:JobStore",
+    "symbol:string",
+    "symbol:Job",
+    "symbol:Queue",
+    "symbol:string",
+    "symbol:string",
+    "symbol:string",
+    "symbol:WIFEXITED",
+    "symbol:crow",
+    "functiondef:load_agent",
+    "functiondef:check_agent_health",
+    "functiondef:main"
+  ],
+  "routes": [],
+  "media_signals": [
+    "whisper"
+  ],
+  "files": [
+    "1Basher.sh",
+    "PRO1_basher.sh",
+    "agent_health_check.py",
+    "sigil_bootstrap.sh",
+    "launch_agents.sh",
+    "run_all_apps.sh",
+    "test_agents.sh",
+    "vercel_secrets_sync.sh",
+    "verse_dna_sync.sh"
+  ]
+}

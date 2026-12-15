@@ -1,0 +1,1 @@
+# nested-pkg\n\n**Intent:** FASTAPI\n**Packed:** Thu Oct 29 17:18:04 EDT 2026\n**Context:** Auto-extracted from /data/data/com.termux/files/home/.nvm/test/fast/Unit tests/mocks/project_dirs/nested-pkg

@@ -1,0 +1,31 @@
+{
+  "module": "signin",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/videocourts/signin",
+  "rel_path": "videocourts/signin",
+  "audited_code_files": 3,
+  "had_entrypoint": false,
+  "capabilities": [
+    "media-pipeline:reel",
+    "symbol:reduceMotion",
+    "symbol:NAV",
+    "symbol:FOOT",
+    "symbol:canon",
+    "symbol:segs",
+    "symbol:last",
+    "symbol:page",
+    "symbol:isCurrent",
+    "symbol:buildHeader",
+    "symbol:target",
+    "symbol:params",
+    "symbol:statusEl"
+  ],
+  "routes": [],
+  "media_signals": [
+    "reel"
+  ],
+  "files": [
+    "index.html",
+    "contact/index.html",
+    "signup/index.html"
+  ]
+}

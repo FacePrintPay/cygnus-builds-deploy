@@ -1,0 +1,18 @@
+{
+  "module": "-https-github.com-TheKre8tive-linked2xyz-ui.git-",
+  "source_path": "/data/data/com.termux/files/home/-https-github.com-TheKre8tive-linked2xyz-ui.git-",
+  "rel_path": "-https-github.com-TheKre8tive-linked2xyz-ui.git-",
+  "audited_code_files": 4,
+  "had_entrypoint": false,
+  "capabilities": [
+    "general-module-runner"
+  ],
+  "routes": [],
+  "media_signals": [],
+  "files": [
+    "docs/index.html",
+    "docs/sigil/index.html",
+    "schema/sigil_state.sql",
+    "scripts/sigil_bootstrap.sh"
+  ]
+}

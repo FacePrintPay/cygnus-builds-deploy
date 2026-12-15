@@ -1,0 +1,16 @@
+{
+  "module": "cpp_gateway",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/AiKre8tive/cpp_gateway",
+  "rel_path": "AiKre8tive/cpp_gateway",
+  "audited_code_files": 2,
+  "had_entrypoint": false,
+  "capabilities": [
+    "general-module-runner"
+  ],
+  "routes": [],
+  "media_signals": [],
+  "files": [
+    "run_gateway.sh",
+    "stop_gateway.sh"
+  ]
+}

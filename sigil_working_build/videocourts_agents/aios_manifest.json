@@ -1,0 +1,30 @@
+{
+  "module": "agents",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/videocourts/agents",
+  "rel_path": "videocourts/agents",
+  "audited_code_files": 2,
+  "had_entrypoint": false,
+  "capabilities": [
+    "media-pipeline:reel",
+    "symbol:reduceMotion",
+    "symbol:NAV",
+    "symbol:FOOT",
+    "symbol:canon",
+    "symbol:segs",
+    "symbol:last",
+    "symbol:page",
+    "symbol:isCurrent",
+    "symbol:buildHeader",
+    "symbol:reduceMotion",
+    "symbol:NAV",
+    "symbol:FOOT"
+  ],
+  "routes": [],
+  "media_signals": [
+    "reel"
+  ],
+  "files": [
+    "agent.html",
+    "agent/index.html"
+  ]
+}

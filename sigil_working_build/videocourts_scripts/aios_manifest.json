@@ -1,0 +1,33 @@
+{
+  "module": "scripts",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/videocourts/scripts",
+  "rel_path": "videocourts/scripts",
+  "audited_code_files": 4,
+  "had_entrypoint": true,
+  "capabilities": [
+    "media-pipeline:pil,video",
+    "functiondef:load_known_endpoints",
+    "functiondef:sanitize_id",
+    "functiondef:build_toolset",
+    "functiondef:invoke_tool",
+    "functiondef:run_cycle",
+    "functiondef:main",
+    "classdef:InlineScriptExtractor",
+    "functiondef:extract_inline_js",
+    "functiondef:extract_ai_functions_from_js",
+    "functiondef:build_inventory",
+    "functiondef:main",
+    "classdef:PageTagParser"
+  ],
+  "routes": [],
+  "media_signals": [
+    "pil",
+    "video"
+  ],
+  "files": [
+    "sigil_bootstrap.sh",
+    "endless_ai_toolset.py",
+    "test_store_ai_harness.py",
+    "verify_live_bus.py"
+  ]
+}

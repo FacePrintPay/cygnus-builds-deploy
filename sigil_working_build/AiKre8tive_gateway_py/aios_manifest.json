@@ -1,0 +1,18 @@
+{
+  "module": "gateway_py",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/AiKre8tive/gateway_py",
+  "rel_path": "AiKre8tive/gateway_py",
+  "audited_code_files": 2,
+  "had_entrypoint": true,
+  "capabilities": [
+    "functiondef:health",
+    "asyncfunctiondef:run_agent",
+    "functiondef:jobs"
+  ],
+  "routes": [],
+  "media_signals": [],
+  "files": [
+    "main.py",
+    "run.sh"
+  ]
+}

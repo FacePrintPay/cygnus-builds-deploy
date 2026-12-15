@@ -1,0 +1,17 @@
+{
+  "module": "FacePrintPay",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/FacePrintPay",
+  "rel_path": "FacePrintPay",
+  "audited_code_files": 3,
+  "had_entrypoint": false,
+  "capabilities": [
+    "general-module-runner"
+  ],
+  "routes": [],
+  "media_signals": [],
+  "files": [
+    "deploy.sh",
+    "index.html",
+    "public/index.html"
+  ]
+}

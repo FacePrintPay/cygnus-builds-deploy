@@ -1,0 +1,52 @@
+{
+  "module": "public",
+  "source_path": "/data/data/com.termux/files/home/videocourts-clean/public",
+  "rel_path": "public",
+  "audited_code_files": 1,
+  "had_entrypoint": false,
+  "capabilities": [
+    "/api/ai/chat",
+    "/api/appearance/request",
+    "/api/bail/post",
+    "/api/calendar",
+    "/api/calendar...",
+    "/api/courts/query",
+    "/api/docs/download",
+    "/api/docs/pilot-pdf",
+    "/api/docs/upload",
+    "/api/efile",
+    "/api/esign",
+    "/api/identity/check",
+    "/api/mocktrial/run",
+    "/api/pilot/info",
+    "/api/pilot/info...",
+    "/api/sessions",
+    "/api/totalrecall",
+    "media-pipeline:video"
+  ],
+  "routes": [
+    "/api/ai/chat",
+    "/api/appearance/request",
+    "/api/bail/post",
+    "/api/calendar",
+    "/api/calendar...",
+    "/api/courts/query",
+    "/api/docs/download",
+    "/api/docs/pilot-pdf",
+    "/api/docs/upload",
+    "/api/efile",
+    "/api/esign",
+    "/api/identity/check",
+    "/api/mocktrial/run",
+    "/api/pilot/info",
+    "/api/pilot/info...",
+    "/api/sessions",
+    "/api/totalrecall"
+  ],
+  "media_signals": [
+    "video"
+  ],
+  "files": [
+    "index.html"
+  ]
+}

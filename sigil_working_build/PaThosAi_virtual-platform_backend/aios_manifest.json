@@ -1,0 +1,54 @@
+{
+  "module": "backend",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/PaThosAi/virtual-platform/backend",
+  "rel_path": "PaThosAi/virtual-platform/backend",
+  "audited_code_files": 9,
+  "had_entrypoint": true,
+  "capabilities": [
+    "/api/auth",
+    "/api/auth/login",
+    "/api/auth/register",
+    "/api/auth:",
+    "/api/pathos",
+    "/api/pathos/execute",
+    "/api/pathos/modules",
+    "/api/pathos:",
+    "media-pipeline:video",
+    "symbol:that",
+    "symbol:PathosController",
+    "symbol:with",
+    "symbol:module",
+    "symbol:startTime",
+    "symbol:result",
+    "symbol:executionTime",
+    "symbol:executionRecord",
+    "symbol:outputMatches",
+    "symbol:errorRecord",
+    "symbol:express",
+    "symbol:mongoose"
+  ],
+  "routes": [
+    "/api/auth",
+    "/api/auth/login",
+    "/api/auth/register",
+    "/api/auth:",
+    "/api/pathos",
+    "/api/pathos/execute",
+    "/api/pathos/modules",
+    "/api/pathos:"
+  ],
+  "media_signals": [
+    "video"
+  ],
+  "files": [
+    "index.html",
+    "pathos.js",
+    "pitch.html",
+    "server.js",
+    "middleware/auth.js",
+    "middleware/license.js",
+    "modules/sentiment.js",
+    "routes/auth.js",
+    "routes/pathos.js"
+  ]
+}

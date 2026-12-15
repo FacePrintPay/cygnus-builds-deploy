@@ -1,0 +1,21 @@
+{
+  "module": "ai4reelz",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/videocourts/ai4reelz",
+  "rel_path": "videocourts/ai4reelz",
+  "audited_code_files": 1,
+  "had_entrypoint": false,
+  "capabilities": [
+    "media-pipeline:reel",
+    "symbol:target",
+    "symbol:params",
+    "symbol:statusEl",
+    "symbol:linkEl"
+  ],
+  "routes": [],
+  "media_signals": [
+    "reel"
+  ],
+  "files": [
+    "ai4reelz.html"
+  ]
+}

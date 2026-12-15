@@ -1,0 +1,25 @@
+{
+  "module": "assets",
+  "source_path": "/data/data/com.termux/files/home/videocourts-clean/assets",
+  "rel_path": "assets",
+  "audited_code_files": 1,
+  "had_entrypoint": false,
+  "capabilities": [
+    "media-pipeline:video",
+    "symbol:VC_API",
+    "symbol:localMediaStream",
+    "symbol:micEnabled",
+    "symbol:camEnabled",
+    "symbol:switchView",
+    "symbol:checkHealth",
+    "symbol:res",
+    "symbol:data"
+  ],
+  "routes": [],
+  "media_signals": [
+    "video"
+  ],
+  "files": [
+    "site.js"
+  ]
+}

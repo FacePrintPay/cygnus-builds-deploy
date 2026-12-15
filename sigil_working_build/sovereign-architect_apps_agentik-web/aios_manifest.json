@@ -1,0 +1,27 @@
+{
+  "module": "agentik-web",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/sovereign-architect/apps/agentik-web",
+  "rel_path": "sovereign-architect/apps/agentik-web",
+  "audited_code_files": 1,
+  "had_entrypoint": false,
+  "capabilities": [
+    "media-pipeline:pil",
+    "symbol:API",
+    "symbol:SWARM",
+    "symbol:light",
+    "symbol:status",
+    "symbol:metricsBox",
+    "symbol:swarmBox",
+    "symbol:resultBox",
+    "symbol:setStatus",
+    "symbol:refresh",
+    "symbol:rotateKey"
+  ],
+  "routes": [],
+  "media_signals": [
+    "pil"
+  ],
+  "files": [
+    "index.html"
+  ]
+}

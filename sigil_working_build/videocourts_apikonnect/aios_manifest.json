@@ -1,0 +1,17 @@
+{
+  "module": "apikonnect",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/videocourts/apikonnect",
+  "rel_path": "videocourts/apikonnect",
+  "audited_code_files": 1,
+  "had_entrypoint": false,
+  "capabilities": [
+    "media-pipeline:pil"
+  ],
+  "routes": [],
+  "media_signals": [
+    "pil"
+  ],
+  "files": [
+    "index.html"
+  ]
+}

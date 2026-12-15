@@ -1,0 +1,32 @@
+{
+  "module": "public",
+  "source_path": "/data/data/com.termux/files/home/videocourts-clean/frontend/public",
+  "rel_path": "frontend/public",
+  "audited_code_files": 1,
+  "had_entrypoint": false,
+  "capabilities": [
+    "/api/identity/check",
+    "/api/sessions",
+    "media-pipeline:video",
+    "symbol:API_BASE",
+    "symbol:checkAPI",
+    "symbol:res",
+    "symbol:data",
+    "symbol:showEnroll",
+    "symbol:caseNum",
+    "symbol:name",
+    "symbol:email",
+    "symbol:role",
+    "symbol:searchCase"
+  ],
+  "routes": [
+    "/api/identity/check",
+    "/api/sessions"
+  ],
+  "media_signals": [
+    "video"
+  ],
+  "files": [
+    "index.html"
+  ]
+}

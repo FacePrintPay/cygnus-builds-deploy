@@ -1,0 +1,30 @@
+{
+  "module": "privacy",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/videocourts/privacy",
+  "rel_path": "videocourts/privacy",
+  "audited_code_files": 3,
+  "had_entrypoint": false,
+  "capabilities": [
+    "media-pipeline:audio",
+    "symbol:reduceMotion",
+    "symbol:NAV",
+    "symbol:FOOT",
+    "symbol:target",
+    "symbol:params",
+    "symbol:statusEl",
+    "symbol:linkEl",
+    "symbol:target",
+    "symbol:params",
+    "symbol:statusEl",
+    "symbol:linkEl"
+  ],
+  "routes": [],
+  "media_signals": [
+    "audio"
+  ],
+  "files": [
+    "index.html",
+    "contact/index.html",
+    "news/index.html"
+  ]
+}

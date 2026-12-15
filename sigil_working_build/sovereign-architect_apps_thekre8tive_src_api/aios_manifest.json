@@ -1,0 +1,22 @@
+{
+  "module": "api",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/sovereign-architect/apps/thekre8tive/src/api",
+  "rel_path": "sovereign-architect/apps/thekre8tive/src/api",
+  "audited_code_files": 2,
+  "had_entrypoint": true,
+  "capabilities": [
+    "classdef:RotateReq",
+    "functiondef:health",
+    "functiondef:rotate",
+    "classdef:TaskReq",
+    "functiondef:health",
+    "functiondef:status",
+    "functiondef:task"
+  ],
+  "routes": [],
+  "media_signals": [],
+  "files": [
+    "keys_api.py",
+    "swarm_api.py"
+  ]
+}

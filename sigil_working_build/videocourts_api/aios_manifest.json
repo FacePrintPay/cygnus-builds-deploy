@@ -1,0 +1,36 @@
+{
+  "module": "api",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/videocourts/api",
+  "rel_path": "videocourts/api",
+  "audited_code_files": 1,
+  "had_entrypoint": false,
+  "capabilities": [
+    "/api/chat",
+    "/api/dockets/track",
+    "/api/security/verify",
+    "media-pipeline:video",
+    "functiondef:_load_compiled_build",
+    "functiondef:_default_licensing_config",
+    "functiondef:_get_licensing_config",
+    "functiondef:_compute_licensing_breakeven",
+    "functiondef:_compute_licensing_projection",
+    "functiondef:_platform_ai_functions",
+    "functiondef:_compute_max_virtual_calendar",
+    "functiondef:_ensure_default_court_slots",
+    "functiondef:_run_server_approval_bot",
+    "functiondef:_get_or_init_user_gate",
+    "functiondef:_check_user_scheduling_eligibility",
+    "functiondef:_load_state"
+  ],
+  "routes": [
+    "/api/chat",
+    "/api/dockets/track",
+    "/api/security/verify"
+  ],
+  "media_signals": [
+    "video"
+  ],
+  "files": [
+    "server.py"
+  ]
+}

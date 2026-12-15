@@ -1,0 +1,26 @@
+{
+  "module": "components",
+  "source_path": "/data/data/com.termux/files/home/videocourts-clean/frontend/src/components",
+  "rel_path": "frontend/src/components",
+  "audited_code_files": 1,
+  "had_entrypoint": false,
+  "capabilities": [
+    "media-pipeline:video",
+    "symbol:VideoCourt",
+    "symbol:localRef",
+    "symbol:remoteRef",
+    "symbol:startVideo",
+    "symbol:stream",
+    "symbol:toggleMic",
+    "symbol:stream",
+    "symbol:toggleCam",
+    "symbol:stream"
+  ],
+  "routes": [],
+  "media_signals": [
+    "video"
+  ],
+  "files": [
+    "VideoCourt.js"
+  ]
+}

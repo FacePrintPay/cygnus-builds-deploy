@@ -1,0 +1,40 @@
+{
+  "module": "agents",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/AiKre8tive/backend/agents",
+  "rel_path": "AiKre8tive/backend/agents",
+  "audited_code_files": 26,
+  "had_entrypoint": false,
+  "capabilities": [
+    "functiondef:load_agent"
+  ],
+  "routes": [],
+  "media_signals": [],
+  "files": [
+    "Callisto.py",
+    "Ceres.py",
+    "Charon.py",
+    "Deimos.py",
+    "Earth.py",
+    "Enceladus.py",
+    "Eris.py",
+    "Europa.py",
+    "Ganymede.py",
+    "Haumea.py",
+    "Io.py",
+    "Jupiter.py",
+    "Luna.py",
+    "Makemake.py",
+    "Mars.py",
+    "Mercury.py",
+    "Neptune.py",
+    "Phobos.py",
+    "Pluto.py",
+    "Saturn.py",
+    "Sun.py",
+    "Titan.py",
+    "Triton.py",
+    "Uranus.py",
+    "Venus.py",
+    "__init__.py"
+  ]
+}

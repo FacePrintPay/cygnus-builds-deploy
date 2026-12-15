@@ -1,0 +1,24 @@
+{
+  "module": "scripts",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/sovereign-architect/scripts",
+  "rel_path": "sovereign-architect/scripts",
+  "audited_code_files": 8,
+  "had_entrypoint": false,
+  "capabilities": [
+    "media-pipeline:video"
+  ],
+  "routes": [],
+  "media_signals": [
+    "video"
+  ],
+  "files": [
+    "sigil_bootstrap.sh",
+    "repodepo/aggregate_artifacts.sh",
+    "repodepo/build_package.sh",
+    "repodepo/deploy.sh",
+    "repodepo/forge_core_artifacts.sh",
+    "repodepo/install_v2_evidence_locked.sh",
+    "repodepo/patch_placeholders.sh",
+    "repodepo/run_pipeline.sh"
+  ]
+}

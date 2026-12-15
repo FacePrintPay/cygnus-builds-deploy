@@ -1,0 +1,163 @@
+### FILE: ./-https-github.com-TheKre8tive-linked2xyz-ui.git-/.aios/blueprint.md | SHA256: 5494fc4f57951b663759c8df27de886c175d9dbbaef85d92a3a9cd5c3f8cd2ff
+# AI OS Blueprint for -https-github.com-thekre8tive-linked2xyz-ui.git-
+
+Project:
+- -https-github.com-thekre8tive-linked2xyz-ui.git-
+- AI OS runtime
+
+Primary agents:
+1. Security controls
+2. Memory orchestration
+3. Tool routing
+4. Governed execution
+
+Operational loop:
+Plan -> Reason -> Tool -> Validate -> Repeat
+
+Governance:
+- sandbox risky shell actions
+- require human approval for high-risk operations
+- keep memory, logs, and state audited
+- validate every tool invocation
+
+
+### FILE: ./-https-github.com-TheKre8tive-linked2xyz-ui.git-/.aios/manifest.json | SHA256: f5c5f05f7049d89f43f5899d1a63a930837064b449c8a6b698cf5fa9fab25d40
+{
+  "project": "-https-github.com-thekre8tive-linked2xyz-ui.git-",
+  "tagline": "AI OS runtime",
+  "ai_os": true,
+  "layers": {
+    "ui": ["TypeScript", "HTML", "CSS"],
+    "orchestration": ["Python", "Agent loops", "Memory", "Model routing"],
+    "system_engine": ["C++", "Rust", "Vector DB", "LLM runtime"],
+    "kernel_core": ["C", "Assembly", "HAL", "MMU"]
+  },
+  "agents": [
+    "Security controls",
+    "Memory orchestration",
+    "Tool routing",
+    "Governed execution"
+  ]
+}
+
+
+### FILE: ./-https-github.com-TheKre8tive-linked2xyz-ui.git-/.vercel/project.json | SHA256: 404972a631bd03363d47b1797efc742a3321faa6f5b883d0a809b814b3c833bd
+{"projectId":"prj_sZWFVGPJANz7KrFlISQBY6sH3zEU","orgId":"team_o5UPga40oCf1HZghhny7eiDN","projectName":"https-github-com-the-kre8tive-linked2xyz-ui-git"}
+
+### FILE: ./-https-github.com-TheKre8tive-linked2xyz-ui.git-/README.md | SHA256: a35e3b913e77c571dc60ca1758fc3d1aece86a6a0ece831ce35f0d5250443fc4
+# -https-github.com-TheKre8tive-linked2xyz-ui.git-
+
+
+### FILE: ./-https-github.com-TheKre8tive-linked2xyz-ui.git-/docs/aios/index.html | SHA256: 43e5a010631ef6d7a53c2ee3cb238bc61269298540f3843d9f10878881e08fb9
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>-https-github.com-thekre8tive-linked2xyz-ui.git- | AI OS</title>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        max-width: 960px;
+        margin: 3rem auto;
+        padding: 0 1.25rem;
+        color: #0f172a;
+      }
+      .card {
+        border: 1px solid #dbeafe;
+        background: #f8fafc;
+        border-radius: 12px;
+        padding: 1rem 1.25rem;
+        margin: 1rem 0;
+      }
+      .badge {
+        display: inline-block;
+        background: #dbeafe;
+        color: #1d4ed8;
+        padding: 0.35rem 0.7rem;
+        border-radius: 999px;
+        font-weight: 700;
+        font-size: 0.78rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="badge">AI OS</div>
+    <h1>-https-github.com-thekre8tive-linked2xyz-ui.git-</h1>
+    <p>AI OS runtime</p>
+
+    <div class="card">
+      <h2>Execution</h2>
+      <p>Agent orchestration, memory routing, and workflow execution.</p>
+    </div>
+    <div class="card">
+      <h2>Safety</h2>
+      <p>Guardrails, sandboxing, approvals, and runtime audit logging.</p>
+    </div>
+    <div class="card">
+      <h2>Deployment</h2>
+      <p>CI/CD, GitHub Pages, environment gates, and release workflows.</p>
+    </div>
+
+    <p><a href="https://github.com/FacePrintPay/-https-github.com-TheKre8tive-linked2xyz-ui.git-">Repository</a></p>
+  </body>
+</html>
+
+
+### FILE: ./-https-github.com-TheKre8tive-linked2xyz-ui.git-/docs/index.html | SHA256: 0ce2b723983cbfb16b3336aec5f929fda98c2d7b7e8091dbdd3d88ff32fafe20
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>-https-github.com-TheKre8tive-linked2xyz-ui.git-</title>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        max-width: 760px;
+        margin: 4rem auto;
+        padding: 0 1.25rem;
+        color: #111827;
+      }
+      a { color: #2563eb; text-decoration: none; }
+      a:hover { text-decoration: underline; }
+    </style>
+  </head>
+  <body>
+    <h1>-https-github.com-TheKre8tive-linked2xyz-ui.git-</h1>
+    <p>GitHub Pages is enabled for this repository.</p>
+    <p><a href="https://github.com/FacePrintPay/-https-github.com-TheKre8tive-linked2xyz-ui.git-">View repository</a></p>
+  </body>
+</html>
+
+
+### FILE: ./-https-github.com-TheKre8tive-linked2xyz-ui.git-/prompts/aios_core.md | SHA256: 2bfb41d55bf1c9f72a257a4249faf6272d0a31276517e80a0f0ef678277c11d6
+# AI OS Prompt Layer for -https-github.com-thekre8tive-linked2xyz-ui.git-
+
+Operational directive:
+- Reason before action
+- Validate tool output
+- Maintain human approval for risky operations
+- Prefer modular solutions
+- Preserve memory and context integrity
+- Keep all state changes auditable
+
+
+### FILE: ./-https-github.com-TheKre8tive-linked2xyz-ui.git-/scripts/aios_bootstrap.sh | SHA256: 95c31dbcbb1d2589303a7daa01abedbd8b48711df988167cb5c1ce51e54ab26a
+#!/usr/bin/env bash
+set -euo pipefail
+
+echo "AI OS bootstrap initiated for -https-github.com-thekre8tive-linked2xyz-ui.git-"
+echo "Plan -> Reason -> Tool -> Validate -> Repeat"
+
+
+### FILE: ./-https-github.com-TheKre8tive-linked2xyz-ui.git-/vercel.json | SHA256: ac150439cf3caa08086d2969810a743e196cc3fc8c74e8c7de43813d7e12ad24
+{
+  "version": 2,
+  "buildCommand": "",
+  "outputDirectory": ".",
+  "cleanUrls": true,
+  "trailingSlash": false
+}
+
+

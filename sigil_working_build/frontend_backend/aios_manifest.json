@@ -1,0 +1,36 @@
+{
+  "module": "backend",
+  "source_path": "/data/data/com.termux/files/home/videocourts-clean/frontend/backend",
+  "rel_path": "frontend/backend",
+  "audited_code_files": 1,
+  "had_entrypoint": true,
+  "capabilities": [
+    "/api/courts/tyler",
+    "/api/evidence/ingest",
+    "/api/forensic/report",
+    "/api/health",
+    "/api/identity/check",
+    "/api/sessions",
+    "media-pipeline:video",
+    "symbol:express",
+    "symbol:cors",
+    "symbol:dotenv",
+    "symbol:path",
+    "symbol:app",
+    "symbol:PORT"
+  ],
+  "routes": [
+    "/api/courts/tyler",
+    "/api/evidence/ingest",
+    "/api/forensic/report",
+    "/api/health",
+    "/api/identity/check",
+    "/api/sessions"
+  ],
+  "media_signals": [
+    "video"
+  ],
+  "files": [
+    "server.js"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "module": "scripts",
+  "source_path": "/data/data/com.termux/files/home/-https-github.com-TheKre8tive-linked2xyz-ui.git-/scripts",
+  "rel_path": "-https-github.com-TheKre8tive-linked2xyz-ui.git-/scripts",
+  "audited_code_files": 1,
+  "had_entrypoint": false,
+  "capabilities": [
+    "general-module-runner"
+  ],
+  "routes": [],
+  "media_signals": [],
+  "files": [
+    "sigil_bootstrap.sh"
+  ]
+}

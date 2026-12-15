@@ -1,0 +1,1 @@
+# pathos-ai\n\n**Intent:** FASTAPI\n**Packed:** Thu Oct 29 17:18:23 EDT 2026\n**Context:** Auto-extracted from /data/data/com.termux/files/home/repo_chain/c25-agent-api/packages/faceprintpay/pathos-ai/public

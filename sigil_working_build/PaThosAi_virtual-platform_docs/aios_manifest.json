@@ -1,0 +1,21 @@
+{
+  "module": "docs",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/PaThosAi/virtual-platform/docs",
+  "rel_path": "PaThosAi/virtual-platform/docs",
+  "audited_code_files": 4,
+  "had_entrypoint": false,
+  "capabilities": [
+    "media-pipeline:video",
+    "symbol:execution"
+  ],
+  "routes": [],
+  "media_signals": [
+    "video"
+  ],
+  "files": [
+    "agents.html",
+    "explainer.html",
+    "index.html",
+    "pitch.html"
+  ]
+}

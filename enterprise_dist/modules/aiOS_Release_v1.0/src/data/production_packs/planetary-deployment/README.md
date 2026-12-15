@@ -1,0 +1,1 @@
+# planetary-deployment\n\n**Intent:** FASTAPI\n**Packed:** Thu Oct 29 17:17:29 EDT 2026\n**Context:** Auto-extracted from /data/data/com.termux/files/home/github-repos/constellation25/all_repos/FacePrintPay/AiKre8tive-Stargate/platform/planetary-deployment

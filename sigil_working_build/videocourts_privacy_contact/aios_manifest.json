@@ -1,0 +1,18 @@
+{
+  "module": "contact",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/videocourts/privacy/contact",
+  "rel_path": "videocourts/privacy/contact",
+  "audited_code_files": 1,
+  "had_entrypoint": false,
+  "capabilities": [
+    "symbol:target",
+    "symbol:params",
+    "symbol:statusEl",
+    "symbol:linkEl"
+  ],
+  "routes": [],
+  "media_signals": [],
+  "files": [
+    "index.html"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "module": "agents",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/sovereign-architect/agents",
+  "rel_path": "sovereign-architect/agents",
+  "audited_code_files": 14,
+  "had_entrypoint": true,
+  "capabilities": [
+    "media-pipeline:pil",
+    "functiondef:compile_deck",
+    "functiondef:build_plan_dict",
+    "functiondef:generate_tasks",
+    "functiondef:main",
+    "functiondef:scan_completed_tasks",
+    "functiondef:calculate_revenue",
+    "functiondef:generate_invoice",
+    "functiondef:main",
+    "functiondef:load_plan",
+    "functiondef:save_plan",
+    "functiondef:execute_step",
+    "functiondef:execute_plan"
+  ],
+  "routes": [],
+  "media_signals": [
+    "pil"
+  ],
+  "files": [
+    "agent_architect.sh",
+    "architect_enqueue.py",
+    "architect_planner.py",
+    "backfill_artifacts_from_done.sh",
+    "compile_deck.py",
+    "enhanced_worker_orchestrator.py",
+    "execute_plan.sh",
+    "fanout_tasks_to_files.py",
+    "generate_1000_tasks.py",
+    "generate_aimetaverse_plan_and_tasks.py",
+    "revenue_collector.py",
+    "simple_plan_executor.py",
+    "worker_orchestrator.py",
+    "yesquid_task_worker.sh"
+  ]
+}

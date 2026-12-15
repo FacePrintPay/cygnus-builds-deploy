@@ -1,0 +1,15 @@
+{
+  "module": "sigil",
+  "source_path": "/data/data/com.termux/files/home/-https-github.com-TheKre8tive-linked2xyz-ui.git-/docs/sigil",
+  "rel_path": "-https-github.com-TheKre8tive-linked2xyz-ui.git-/docs/sigil",
+  "audited_code_files": 1,
+  "had_entrypoint": false,
+  "capabilities": [
+    "general-module-runner"
+  ],
+  "routes": [],
+  "media_signals": [],
+  "files": [
+    "index.html"
+  ]
+}

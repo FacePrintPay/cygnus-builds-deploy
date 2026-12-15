@@ -1,0 +1,13 @@
+{
+  "module": "metaverse-directory",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/videocourts/metaverse-directory",
+  "rel_path": "videocourts/metaverse-directory",
+  "audited_code_files": 0,
+  "had_entrypoint": false,
+  "capabilities": [
+    "general-module-runner"
+  ],
+  "routes": [],
+  "media_signals": [],
+  "files": []
+}

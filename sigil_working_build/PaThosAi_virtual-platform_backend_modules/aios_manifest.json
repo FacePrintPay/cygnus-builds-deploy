@@ -1,0 +1,18 @@
+{
+  "module": "modules",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/PaThosAi/virtual-platform/backend/modules",
+  "rel_path": "PaThosAi/virtual-platform/backend/modules",
+  "audited_code_files": 1,
+  "had_entrypoint": false,
+  "capabilities": [
+    "symbol:Sentiment",
+    "symbol:sentiment",
+    "symbol:text",
+    "symbol:result"
+  ],
+  "routes": [],
+  "media_signals": [],
+  "files": [
+    "sentiment.js"
+  ]
+}

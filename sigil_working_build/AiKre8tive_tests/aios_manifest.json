@@ -1,0 +1,17 @@
+{
+  "module": "tests",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/AiKre8tive/tests",
+  "rel_path": "AiKre8tive/tests",
+  "audited_code_files": 1,
+  "had_entrypoint": false,
+  "capabilities": [
+    "/api/proxy"
+  ],
+  "routes": [
+    "/api/proxy"
+  ],
+  "media_signals": [],
+  "files": [
+    "test.sh"
+  ]
+}

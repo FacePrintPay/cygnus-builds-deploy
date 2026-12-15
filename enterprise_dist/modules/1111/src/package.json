@@ -1,0 +1,17 @@
+<<<<<<< Updated upstream
+{
+  "name": "1111",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "bash run.sh",
+    "test": "echo ok",
+    "build": "echo 'Vercel Build Ready'"
+  },
+  "author": "Cygel White / FacePrintPay",
+  "license": "MIT"
+}
+=======
+{"name":"1111","version":"1.0.0","scripts":{"start":"bash run.sh","test":"echo ok"},"author":"Cygel White / FacePrintPay","license":"MIT"}
+
+>>>>>>> Stashed changes
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=package.json

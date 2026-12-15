@@ -1,0 +1,20 @@
+{
+  "module": "sync",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/AiKre8tive/sync",
+  "rel_path": "AiKre8tive/sync",
+  "audited_code_files": 2,
+  "had_entrypoint": true,
+  "capabilities": [
+    "media-pipeline:whisper",
+    "classdef:WhisperSync",
+    "functiondef:main"
+  ],
+  "routes": [],
+  "media_signals": [
+    "whisper"
+  ],
+  "files": [
+    "chronos.py",
+    "whisper_sync.py"
+  ]
+}

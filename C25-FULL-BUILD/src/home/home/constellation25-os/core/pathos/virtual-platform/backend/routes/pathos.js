@@ -1,0 +1,1 @@
+/data/data/com.termux/files/home/constellation25-os/core/pathos/virtual-platform/backend/routes/pathos.js

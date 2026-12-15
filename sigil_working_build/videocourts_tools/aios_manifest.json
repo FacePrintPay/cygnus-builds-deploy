@@ -1,0 +1,38 @@
+{
+  "module": "tools",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/videocourts/tools",
+  "rel_path": "videocourts/tools",
+  "audited_code_files": 8,
+  "had_entrypoint": true,
+  "capabilities": [
+    "media-pipeline:concat,render,video",
+    "functiondef:pages",
+    "functiondef:audit",
+    "functiondef:coverage",
+    "functiondef:main",
+    "symbol:html",
+    "symbol:errors",
+    "symbol:copied",
+    "symbol:dom",
+    "symbol:checks",
+    "symbol:html",
+    "symbol:errors",
+    "symbol:downloads"
+  ],
+  "routes": [],
+  "media_signals": [
+    "concat",
+    "render",
+    "video"
+  ],
+  "files": [
+    "audit.py",
+    "index.html",
+    "tpr.js",
+    "tvl.js",
+    "tvt.js",
+    "education/index.html",
+    "enterprise/index.html",
+    "labs/index.html"
+  ]
+}

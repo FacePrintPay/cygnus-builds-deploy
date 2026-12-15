@@ -1,0 +1,1 @@
+# rotate-bits\n\n**Intent:** FASTAPI\n**Packed:** Thu Oct 29 17:25:32 EDT 2026\n**Context:** Auto-extracted from /data/data/com.termux/files/home/repo_chain/llama.cpp/examples/gguf-hash/deps/rotate-bits

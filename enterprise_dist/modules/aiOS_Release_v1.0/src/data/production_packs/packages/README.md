@@ -1,0 +1,1 @@
+# packages\n\n**Intent:** FASTAPI\n**Packed:** Thu Oct 29 17:20:23 EDT 2026\n**Context:** Auto-extracted from /data/data/com.termux/files/home/repo_chain/constellation25-mono/kreativekoncepts/packages/vite/src/node/__tests__/packages

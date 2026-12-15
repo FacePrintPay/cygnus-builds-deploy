@@ -1,0 +1,16 @@
+{
+  "module": "docs",
+  "source_path": "/data/data/com.termux/files/home/-https-github.com-TheKre8tive-linked2xyz-ui.git-/docs",
+  "rel_path": "-https-github.com-TheKre8tive-linked2xyz-ui.git-/docs",
+  "audited_code_files": 2,
+  "had_entrypoint": false,
+  "capabilities": [
+    "general-module-runner"
+  ],
+  "routes": [],
+  "media_signals": [],
+  "files": [
+    "index.html",
+    "sigil/index.html"
+  ]
+}

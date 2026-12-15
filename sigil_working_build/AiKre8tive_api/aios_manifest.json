@@ -1,0 +1,35 @@
+{
+  "module": "api",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/AiKre8tive/api",
+  "rel_path": "AiKre8tive/api",
+  "audited_code_files": 7,
+  "had_entrypoint": true,
+  "capabilities": [
+    "/api/run/",
+    "classdef:RunRequest",
+    "functiondef:health",
+    "functiondef:run_agent",
+    "classdef:RunRequest",
+    "functiondef:health",
+    "functiondef:run_agent",
+    "functiondef:info",
+    "functiondef:run_agent",
+    "classdef:RunRequest",
+    "functiondef:health",
+    "functiondef:run_agent",
+    "functiondef:root"
+  ],
+  "routes": [
+    "/api/run/"
+  ],
+  "media_signals": [],
+  "files": [
+    "core.py",
+    "dwarfs.py",
+    "gateway.py",
+    "giants.py",
+    "health.py",
+    "moons.py",
+    "relay.py"
+  ]
+}

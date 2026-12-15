@@ -1,0 +1,24 @@
+{
+  "module": "middleware",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/PaThosAi/virtual-platform/backend/middleware",
+  "rel_path": "PaThosAi/virtual-platform/backend/middleware",
+  "audited_code_files": 2,
+  "had_entrypoint": false,
+  "capabilities": [
+    "symbol:jwt",
+    "symbol:authMiddleware",
+    "symbol:token",
+    "symbol:decoded",
+    "symbol:path",
+    "symbol:licenseMiddleware",
+    "symbol:providedLicenseKey",
+    "symbol:licensePath",
+    "symbol:storedLicenseKey"
+  ],
+  "routes": [],
+  "media_signals": [],
+  "files": [
+    "auth.js",
+    "license.js"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "module": "https-github.com-TheKre8tive-linked2xyz-ui.git-",
+  "source_dir": "-https-github.com-TheKre8tive-linked2xyz-ui.git-",
+  "unique_files": 9,
+  "sha256": "d4ed2ab2f030875e8befe1133daa460f117ab041d5518b1b34a3d2875171bce1",
+  "standalone_runner": "./enterprise_dist/modules/https-github.com-TheKre8tive-linked2xyz-ui.git-/run_module.sh"
+}

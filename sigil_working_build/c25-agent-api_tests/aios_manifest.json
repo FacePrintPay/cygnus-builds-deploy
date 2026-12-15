@@ -1,0 +1,17 @@
+{
+  "module": "tests",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/c25-agent-api/tests",
+  "rel_path": "c25-agent-api/tests",
+  "audited_code_files": 1,
+  "had_entrypoint": false,
+  "capabilities": [
+    "/api/proxy"
+  ],
+  "routes": [
+    "/api/proxy"
+  ],
+  "media_signals": [],
+  "files": [
+    "test.sh"
+  ]
+}

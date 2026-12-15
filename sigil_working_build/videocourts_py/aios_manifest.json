@@ -1,0 +1,47 @@
+{
+  "module": "py",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/videocourts/py",
+  "rel_path": "videocourts/py",
+  "audited_code_files": 2,
+  "had_entrypoint": true,
+  "capabilities": [
+    "/api/chat",
+    "/api/dial",
+    "/api/health",
+    "/api/leads",
+    "/api/leads/",
+    "/api/llm",
+    "/api/v1/outbound/call",
+    "/api/v1/outbound/handoff",
+    "media-pipeline:tts",
+    "functiondef:_have",
+    "functiondef:_init_tts",
+    "functiondef:_tts_worker",
+    "functiondef:say",
+    "functiondef:_stt_listen",
+    "functiondef:_local_brain",
+    "functiondef:_openai_brain",
+    "functiondef:_ollama_brain",
+    "functiondef:think",
+    "functiondef:user_said",
+    "functiondef:listen_once",
+    "functiondef:speak_only"
+  ],
+  "routes": [
+    "/api/chat",
+    "/api/dial",
+    "/api/health",
+    "/api/leads",
+    "/api/leads/",
+    "/api/llm",
+    "/api/v1/outbound/call",
+    "/api/v1/outbound/handoff"
+  ],
+  "media_signals": [
+    "tts"
+  ],
+  "files": [
+    "main.py",
+    "server.py"
+  ]
+}

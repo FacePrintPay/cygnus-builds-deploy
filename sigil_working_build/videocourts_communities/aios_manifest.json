@@ -1,0 +1,24 @@
+{
+  "module": "communities",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/videocourts/communities",
+  "rel_path": "videocourts/communities",
+  "audited_code_files": 3,
+  "had_entrypoint": false,
+  "capabilities": [
+    "symbol:target",
+    "symbol:params",
+    "symbol:statusEl",
+    "symbol:linkEl",
+    "symbol:target",
+    "symbol:params",
+    "symbol:statusEl",
+    "symbol:linkEl"
+  ],
+  "routes": [],
+  "media_signals": [],
+  "files": [
+    "index.html",
+    "avatar-create/index.html",
+    "worlds/index.html"
+  ]
+}

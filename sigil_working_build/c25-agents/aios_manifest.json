@@ -1,0 +1,42 @@
+{
+  "module": "c25-agents",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/c25-agents",
+  "rel_path": "c25-agents",
+  "audited_code_files": 5,
+  "had_entrypoint": true,
+  "capabilities": [
+    "/api/generate",
+    "/api/v1/agents",
+    "/api/v1/execute",
+    "/api/v1/logs",
+    "/api/v1/modules",
+    "/api/v1/prompt",
+    "media-pipeline:video",
+    "functiondef:init_db",
+    "classdef:PromptRequest",
+    "asyncfunctiondef:read_root",
+    "asyncfunctiondef:handle_prompt",
+    "functiondef:get_logs",
+    "functiondef:get_agents",
+    "functiondef:get_modules",
+    "asyncfunctiondef:execute_command"
+  ],
+  "routes": [
+    "/api/generate",
+    "/api/v1/agents",
+    "/api/v1/execute",
+    "/api/v1/logs",
+    "/api/v1/modules",
+    "/api/v1/prompt"
+  ],
+  "media_signals": [
+    "video"
+  ],
+  "files": [
+    "main.py",
+    "docs/index.html",
+    "docs/sigil/index.html",
+    "schema/sigil_state.sql",
+    "scripts/sigil_bootstrap.sh"
+  ]
+}

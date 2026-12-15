@@ -1,0 +1,22 @@
+{
+  "module": "news",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/videocourts/news",
+  "rel_path": "videocourts/news",
+  "audited_code_files": 1,
+  "had_entrypoint": false,
+  "capabilities": [
+    "media-pipeline:render",
+    "symbol:reduceMotion",
+    "symbol:NAV",
+    "symbol:FOOT",
+    "symbol:canon",
+    "symbol:segs"
+  ],
+  "routes": [],
+  "media_signals": [
+    "render"
+  ],
+  "files": [
+    "index.html"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "module": "repodepo",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/sovereign-architect/scripts/repodepo",
+  "rel_path": "sovereign-architect/scripts/repodepo",
+  "audited_code_files": 7,
+  "had_entrypoint": false,
+  "capabilities": [
+    "media-pipeline:video"
+  ],
+  "routes": [],
+  "media_signals": [
+    "video"
+  ],
+  "files": [
+    "aggregate_artifacts.sh",
+    "build_package.sh",
+    "deploy.sh",
+    "forge_core_artifacts.sh",
+    "install_v2_evidence_locked.sh",
+    "patch_placeholders.sh",
+    "run_pipeline.sh"
+  ]
+}

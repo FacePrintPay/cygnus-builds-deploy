@@ -1,0 +1,46 @@
+{
+  "module": "frontend",
+  "source_path": "/data/data/com.termux/files/home/videocourts-clean/frontend",
+  "rel_path": "frontend",
+  "audited_code_files": 5,
+  "had_entrypoint": true,
+  "capabilities": [
+    "/api/courts/tyler",
+    "/api/evidence/ingest",
+    "/api/forensic/report",
+    "/api/health",
+    "/api/identity/check",
+    "/api/sessions",
+    "media-pipeline:video",
+    "symbol:API_BASE",
+    "symbol:checkAPI",
+    "symbol:res",
+    "symbol:data",
+    "symbol:showEnroll",
+    "symbol:caseNum",
+    "symbol:name",
+    "symbol:email",
+    "symbol:role",
+    "symbol:searchCase",
+    "symbol:express",
+    "symbol:cors"
+  ],
+  "routes": [
+    "/api/courts/tyler",
+    "/api/evidence/ingest",
+    "/api/forensic/report",
+    "/api/health",
+    "/api/identity/check",
+    "/api/sessions"
+  ],
+  "media_signals": [
+    "video"
+  ],
+  "files": [
+    "index.html",
+    "backend/server.js",
+    "docs/index.html",
+    "public/index.html",
+    "src/components/VideoCourt.js"
+  ]
+}

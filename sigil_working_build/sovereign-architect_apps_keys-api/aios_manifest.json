@@ -1,0 +1,20 @@
+{
+  "module": "keys-api",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/sovereign-architect/apps/keys-api",
+  "rel_path": "sovereign-architect/apps/keys-api",
+  "audited_code_files": 1,
+  "had_entrypoint": true,
+  "capabilities": [
+    "classdef:KeyRotationRequest",
+    "classdef:KeyRotationResponse",
+    "asyncfunctiondef:root",
+    "asyncfunctiondef:health",
+    "asyncfunctiondef:metrics",
+    "asyncfunctiondef:rotate_key"
+  ],
+  "routes": [],
+  "media_signals": [],
+  "files": [
+    "output.py"
+  ]
+}

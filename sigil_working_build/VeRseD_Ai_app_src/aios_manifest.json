@@ -1,0 +1,16 @@
+{
+  "module": "src",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/VeRseD_Ai/app/src",
+  "rel_path": "VeRseD_Ai/app/src",
+  "audited_code_files": 2,
+  "had_entrypoint": false,
+  "capabilities": [
+    "general-module-runner"
+  ],
+  "routes": [],
+  "media_signals": [],
+  "files": [
+    "index.html",
+    "pitch.html"
+  ]
+}

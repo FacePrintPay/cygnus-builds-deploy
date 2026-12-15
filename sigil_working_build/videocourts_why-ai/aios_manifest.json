@@ -1,0 +1,24 @@
+{
+  "module": "why-ai",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/videocourts/why-ai",
+  "rel_path": "videocourts/why-ai",
+  "audited_code_files": 2,
+  "had_entrypoint": false,
+  "capabilities": [
+    "media-pipeline:pil",
+    "symbol:reduceMotion",
+    "symbol:NAV",
+    "symbol:target",
+    "symbol:params",
+    "symbol:statusEl",
+    "symbol:linkEl"
+  ],
+  "routes": [],
+  "media_signals": [
+    "pil"
+  ],
+  "files": [
+    "index.html",
+    "avatar-create/index.html"
+  ]
+}

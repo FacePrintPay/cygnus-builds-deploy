@@ -1,0 +1,27 @@
+{
+  "module": "middleware",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/c25-agent-core/backend/middleware",
+  "rel_path": "c25-agent-core/backend/middleware",
+  "audited_code_files": 2,
+  "had_entrypoint": false,
+  "capabilities": [
+    "symbol:jwt",
+    "symbol:config",
+    "symbol:auth",
+    "symbol:authHeader",
+    "symbol:token",
+    "symbol:decoded",
+    "symbol:authorize",
+    "symbol:optionalAuth",
+    "symbol:authHeader",
+    "symbol:token",
+    "symbol:config",
+    "symbol:for"
+  ],
+  "routes": [],
+  "media_signals": [],
+  "files": [
+    "auth.js",
+    "errorHandler.js"
+  ]
+}

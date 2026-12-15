@@ -1,0 +1,29 @@
+{
+  "module": "apk",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/videocourts/apk",
+  "rel_path": "videocourts/apk",
+  "audited_code_files": 1,
+  "had_entrypoint": false,
+  "capabilities": [
+    "/api/apk/latest",
+    "/api/probe/run",
+    "/api/tools",
+    "symbol:isGitHubPages",
+    "symbol:setBadge",
+    "symbol:loadStaticCatalogFallback",
+    "symbol:res",
+    "symbol:data",
+    "symbol:list",
+    "symbol:loadLiveApi",
+    "symbol:hRes"
+  ],
+  "routes": [
+    "/api/apk/latest",
+    "/api/probe/run",
+    "/api/tools"
+  ],
+  "media_signals": [],
+  "files": [
+    "index.html"
+  ]
+}

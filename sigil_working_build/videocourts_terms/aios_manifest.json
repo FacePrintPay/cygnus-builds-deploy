@@ -1,0 +1,23 @@
+{
+  "module": "terms",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/videocourts/terms",
+  "rel_path": "videocourts/terms",
+  "audited_code_files": 1,
+  "had_entrypoint": false,
+  "capabilities": [
+    "media-pipeline:reel",
+    "symbol:reduceMotion",
+    "symbol:NAV",
+    "symbol:FOOT",
+    "symbol:canon",
+    "symbol:segs",
+    "symbol:last"
+  ],
+  "routes": [],
+  "media_signals": [
+    "reel"
+  ],
+  "files": [
+    "index.html"
+  ]
+}

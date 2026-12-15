@@ -1,0 +1,7 @@
+{
+  "module": "AI",
+  "source_dir": "AI",
+  "unique_files": 136,
+  "sha256": "292c376c379fbe558f77c56e1976a0d44d1b1fb29e5f069f3afecf8084316c80",
+  "standalone_runner": "./enterprise_dist/modules/AI/run_module.sh"
+}

@@ -1,0 +1,1 @@
+# python_api\n\n**Intent:** STATIC\n**Packed:** Thu Oct 29 17:34:18 EDT 2026\n**Context:** Auto-extracted from /data/data/com.termux/files/home/github_sync/WideOpen-Obsidian/Termux_Backup_20251227_231515/scripts/data/data/com.termux/files/home/STACK/services/python_api

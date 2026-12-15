@@ -1,0 +1,21 @@
+{
+  "module": "swarm-api",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/sovereign-architect/apps/swarm-api",
+  "rel_path": "sovereign-architect/apps/swarm-api",
+  "audited_code_files": 1,
+  "had_entrypoint": true,
+  "capabilities": [
+    "classdef:TaskRequest",
+    "classdef:TaskResponse",
+    "classdef:SwarmStatus",
+    "asyncfunctiondef:root",
+    "asyncfunctiondef:health",
+    "asyncfunctiondef:swarm_status",
+    "asyncfunctiondef:create_task"
+  ],
+  "routes": [],
+  "media_signals": [],
+  "files": [
+    "swarm_api.py"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "module": "why-ai",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/videocourts/labs/why-ai",
+  "rel_path": "videocourts/labs/why-ai",
+  "audited_code_files": 1,
+  "had_entrypoint": false,
+  "capabilities": [
+    "symbol:target",
+    "symbol:params",
+    "symbol:statusEl",
+    "symbol:linkEl"
+  ],
+  "routes": [],
+  "media_signals": [],
+  "files": [
+    "index.html"
+  ]
+}

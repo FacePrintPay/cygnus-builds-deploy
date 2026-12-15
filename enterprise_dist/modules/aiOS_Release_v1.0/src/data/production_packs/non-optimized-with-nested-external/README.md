@@ -1,0 +1,1 @@
+# non-optimized-with-nested-external\n\n**Intent:** FASTAPI\n**Packed:** Thu Oct 29 17:21:32 EDT 2026\n**Context:** Auto-extracted from /data/data/com.termux/files/home/repo_chain/constellation25-mono/kreativekoncepts/playground/ssr-deps/non-optimized-with-nested-external

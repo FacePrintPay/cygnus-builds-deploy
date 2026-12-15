@@ -1,0 +1,19 @@
+{
+  "module": "PlanetaryAgents",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/PlanetaryAgents",
+  "rel_path": "PlanetaryAgents",
+  "audited_code_files": 5,
+  "had_entrypoint": false,
+  "capabilities": [
+    "general-module-runner"
+  ],
+  "routes": [],
+  "media_signals": [],
+  "files": [
+    "docs/index.html",
+    "docs/sigil/index.html",
+    "public/index.html",
+    "schema/sigil_state.sql",
+    "scripts/sigil_bootstrap.sh"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "module": "ai-education",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/videocourts/ai-education",
+  "rel_path": "videocourts/ai-education",
+  "audited_code_files": 1,
+  "had_entrypoint": false,
+  "capabilities": [
+    "symbol:target",
+    "symbol:params",
+    "symbol:statusEl",
+    "symbol:linkEl"
+  ],
+  "routes": [],
+  "media_signals": [],
+  "files": [
+    "ai-education.html"
+  ]
+}

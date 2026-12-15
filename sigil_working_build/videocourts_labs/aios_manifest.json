@@ -1,0 +1,32 @@
+{
+  "module": "labs",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/videocourts/labs",
+  "rel_path": "videocourts/labs",
+  "audited_code_files": 4,
+  "had_entrypoint": false,
+  "capabilities": [
+    "media-pipeline:video",
+    "symbol:reduceMotion",
+    "symbol:NAV",
+    "symbol:FOOT",
+    "symbol:target",
+    "symbol:params",
+    "symbol:statusEl",
+    "symbol:linkEl",
+    "symbol:target",
+    "symbol:params",
+    "symbol:statusEl",
+    "symbol:linkEl",
+    "symbol:target"
+  ],
+  "routes": [],
+  "media_signals": [
+    "video"
+  ],
+  "files": [
+    "index.html",
+    "education/index.html",
+    "metabox/index.html",
+    "why-ai/index.html"
+  ]
+}

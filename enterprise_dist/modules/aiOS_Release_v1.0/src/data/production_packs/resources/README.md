@@ -1,0 +1,1 @@
+# resources\n\n**Intent:** FASTAPI\n**Packed:** Thu Oct 29 17:19:54 EDT 2026\n**Context:** Auto-extracted from /data/data/com.termux/files/home/repo_chain/data-api/src/main/resources/META-INF/resources

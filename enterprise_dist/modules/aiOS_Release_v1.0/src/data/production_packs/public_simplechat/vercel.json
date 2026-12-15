@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "public": true,
+  "outputDirectory": ".",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "routes": [
+    { "src": "/api/(.*)", "dest": "https://constellation25-nu.vercel.app/api//data/data/com.termux/files/home/llama.cpp/tools/server/public_simplechat/index.html" },
+    { "src": "/(.*)", "dest": "//data/data/com.termux/files/home/llama.cpp/tools/server/public_simplechat/index.html" }
+  ]
+}
+
+# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=vercel.json

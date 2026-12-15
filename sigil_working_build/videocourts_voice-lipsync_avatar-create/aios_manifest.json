@@ -1,0 +1,18 @@
+{
+  "module": "avatar-create",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/videocourts/voice-lipsync/avatar-create",
+  "rel_path": "videocourts/voice-lipsync/avatar-create",
+  "audited_code_files": 1,
+  "had_entrypoint": false,
+  "capabilities": [
+    "symbol:target",
+    "symbol:params",
+    "symbol:statusEl",
+    "symbol:linkEl"
+  ],
+  "routes": [],
+  "media_signals": [],
+  "files": [
+    "index.html"
+  ]
+}

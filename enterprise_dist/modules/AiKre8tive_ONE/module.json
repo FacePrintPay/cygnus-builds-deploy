@@ -1,0 +1,7 @@
+{
+  "module": "AiKre8tive_ONE",
+  "source_dir": "AiKre8tive_ONE",
+  "unique_files": 6,
+  "sha256": "ad58b8b33e0fb97cf48de507dc724e749129aedf1c5798ef155058ac9427cf0d",
+  "standalone_runner": "./enterprise_dist/modules/AiKre8tive_ONE/run_module.sh"
+}

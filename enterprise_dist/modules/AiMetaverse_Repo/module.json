@@ -1,0 +1,7 @@
+{
+  "module": "AiMetaverse_Repo",
+  "source_dir": "AiMetaverse_Repo",
+  "unique_files": 2,
+  "sha256": "0b6b83cc190924cdfe59641cd70753dba388319ebaff49a6a90b3019c909c14d",
+  "standalone_runner": "./enterprise_dist/modules/AiMetaverse_Repo/run_module.sh"
+}

@@ -1,0 +1,17 @@
+{
+  "module": "config",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/c25-agent-core/backend/config",
+  "rel_path": "c25-agent-core/backend/config",
+  "audited_code_files": 1,
+  "had_entrypoint": false,
+  "capabilities": [
+    "/api/query"
+  ],
+  "routes": [
+    "/api/query"
+  ],
+  "media_signals": [],
+  "files": [
+    "config.js"
+  ]
+}

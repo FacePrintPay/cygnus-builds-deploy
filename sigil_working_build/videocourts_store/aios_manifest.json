@@ -1,0 +1,57 @@
+{
+  "module": "store",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/videocourts/store",
+  "rel_path": "videocourts/store",
+  "audited_code_files": 22,
+  "had_entrypoint": false,
+  "capabilities": [
+    "/api/chat",
+    "media-pipeline:audio,concat,reel,render,video",
+    "symbol:boot",
+    "symbol:btn",
+    "symbol:out",
+    "symbol:prompt",
+    "symbol:PROF",
+    "symbol:hooks",
+    "symbol:key",
+    "symbol:hook",
+    "symbol:cfg",
+    "symbol:saveCfg",
+    "symbol:parseCsv",
+    "symbol:rows"
+  ],
+  "routes": [
+    "/api/chat"
+  ],
+  "media_signals": [
+    "audio",
+    "concat",
+    "reel",
+    "render",
+    "video"
+  ],
+  "files": [
+    "agentik-crm.html",
+    "ai-education-hub.html",
+    "ai-education.html",
+    "ai4reelz.html",
+    "aig-store.html",
+    "air-lyrics.js",
+    "airecords.html",
+    "app-builder.html",
+    "bitbucks.html",
+    "communities.html",
+    "commz.html",
+    "crm-integrations.js",
+    "exploremars.html",
+    "faceforge.html",
+    "metaverse-directory.html",
+    "metaverse-toolkit.html",
+    "prompter.html",
+    "virtualstore.html",
+    "voicelip.html",
+    "vr-hub.html",
+    "vtwin.html",
+    "webstudio.html"
+  ]
+}

@@ -1,0 +1,1 @@
+# popup\n\n**Intent:** FASTAPI\n**Packed:** Thu Oct 29 17:17:02 EDT 2026\n**Context:** Auto-extracted from /data/data/com.termux/files/home/github-repos/constellation25/all_repos/FacePrintPay/ai-web-extensions/chatgpt-auto-continue/chromium/extension/popup

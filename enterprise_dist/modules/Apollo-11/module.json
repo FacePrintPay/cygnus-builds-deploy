@@ -1,0 +1,7 @@
+{
+  "module": "Apollo-11",
+  "source_dir": "Apollo-11",
+  "unique_files": 85,
+  "sha256": "2af00a72a9b043f828b757e568315f807cce81b58cb9971a7cf206a4632cedef",
+  "standalone_runner": "./enterprise_dist/modules/Apollo-11/run_module.sh"
+}

@@ -1,0 +1,18 @@
+{
+  "module": "docs",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/videocourts/docs",
+  "rel_path": "videocourts/docs",
+  "audited_code_files": 2,
+  "had_entrypoint": false,
+  "capabilities": [
+    "media-pipeline:video"
+  ],
+  "routes": [],
+  "media_signals": [
+    "video"
+  ],
+  "files": [
+    "index.html",
+    "sigil/index.html"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "module": "AiMetaverse-Orgin",
+  "source_dir": "AiMetaverse-Orgin",
+  "unique_files": 15,
+  "sha256": "3d829344296998d252d522e4494bbac960df9e75d4a07ef8cc85baa96af217ae",
+  "standalone_runner": "./enterprise_dist/modules/AiMetaverse-Orgin/run_module.sh"
+}

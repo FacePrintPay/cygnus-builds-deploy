@@ -1,0 +1,32 @@
+{
+  "module": "public",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/VeRseD_Ai/public",
+  "rel_path": "VeRseD_Ai/public",
+  "audited_code_files": 2,
+  "had_entrypoint": false,
+  "capabilities": [
+    "/api/v1/agents/query",
+    "/api/v1/serve-ad",
+    "/api/v1/store/products",
+    "symbol:API_URL",
+    "symbol:userTier",
+    "symbol:unlockConsole",
+    "symbol:loadAgents",
+    "symbol:grid",
+    "symbol:response",
+    "symbol:data",
+    "symbol:agents",
+    "symbol:card",
+    "symbol:handlePrompt"
+  ],
+  "routes": [
+    "/api/v1/agents/query",
+    "/api/v1/serve-ad",
+    "/api/v1/store/products"
+  ],
+  "media_signals": [],
+  "files": [
+    "index.html",
+    "pitch.html"
+  ]
+}

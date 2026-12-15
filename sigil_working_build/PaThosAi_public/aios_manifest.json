@@ -1,0 +1,16 @@
+{
+  "module": "public",
+  "source_path": "/data/data/com.termux/files/home/c25_repos/PaThosAi/public",
+  "rel_path": "PaThosAi/public",
+  "audited_code_files": 2,
+  "had_entrypoint": false,
+  "capabilities": [
+    "general-module-runner"
+  ],
+  "routes": [],
+  "media_signals": [],
+  "files": [
+    "index.html",
+    "pitch.html"
+  ]
+}
